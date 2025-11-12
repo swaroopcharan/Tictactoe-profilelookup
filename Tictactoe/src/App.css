@@ -1,0 +1,134 @@
+/* ---------- GLOBAL ---------- */
+body {
+  background-color: #c0c0c0; /* classic Windows gray */
+  font-family: "Courier New", monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+.game-container {
+  text-align: center;
+  background-color: #d4d0c8;
+  border: 2px solid #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+  box-shadow: inset 2px 2px 0 #ffffff, inset -2px -2px 0 #808080;
+  padding: 20px;
+  width: 340px;
+}
+
+h1 {
+  color: #000080;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px #ffffff;
+}
+
+/* ---------- STATUS TEXT ---------- */
+.status {
+  background-color: #e0e0e0;
+  border: 2px solid #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+  padding: 8px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #000;
+}
+
+/* ---------- BOARD ---------- */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 5px;
+  justify-content: center;
+}
+
+/* ---------- CELLS ---------- */
+.square {
+  width: 100px;
+  height: 100px;
+  background-color: #c0c0c0;
+  border: 2px solid #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #000;
+  transition: background-color 0.2s ease;
+}
+
+.square:hover {
+  background-color: #dcdcdc;
+}
+
+.square.X {
+  color: #000080;
+}
+
+.square.O {
+  color: #800000;
+}
+
+/* ---------- WINNER HIGHLIGHT ---------- */
+.square.winner {
+  background-color: #ffff80;
+  border: 2px solid #000;
+}
+
+/* ---------- GAME INFO / MOVES ---------- */
+.game-info {
+  margin-top: 15px;
+  text-align: left;
+  background-color: #e0e0e0;
+  border: 2px solid #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+  padding: 8px;
+}
+
+.game-info button {
+  display: block;
+  background-color: #c0c0c0;
+  border: 2px solid #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+  margin-top: 5px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-family: "Courier New", monospace;
+  color: #000;
+}
+
+.game-info button:hover {
+  background-color: #dcdcdc;
+}
+.restart-btn {
+  display: block;
+  background-color: #c0c0c0;
+  border: 2px solid #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+  margin-top: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-family: "Courier New", monospace;
+  color: #000;
+  width: 100%;
+}
+
+.restart-btn:hover {
+  background-color: #dcdcdc;
+}
+
+/* ---------- SCROLLBAR REMOVAL FOR CLEAN LOOK ---------- */
+ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
